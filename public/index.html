@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Budget <span>Buddy</span></h1>
+            <p>Track your spending, master your budget.</p>
+        </header>
+
+        <div class="dashboard-grid">
+            <section class="summary-section">
+                <div class="card total-card">
+                    <h3>Today</h3>
+                    <p>₹<span id="todayTotal">0</span></p>
+                </div>
+                <div class="card total-card">
+                    <h3>This Week</h3>
+                    <p>₹<span id="weekTotal">0</span></p>
+                </div>
+                <div class="card total-card highlight">
+                    <h3>This Month</h3>
+                    <p>₹<span id="monthTotal">0</span></p>
+                </div>
+            </section>
+
+            <section class="chart-section card">
+                <h3>Spending Breakdown</h3>
+                <canvas id="expenseChart"></canvas>
+            </section>
+
+            <section class="form-section card">
+                <h3>Add New Expense</h3>
+                <form id="expenseForm">
+                    <div class="input-group">
+                        <input type="date" id="date" required>
+                        <input type="number" id="amount" placeholder="Amount (₹)" required>
+                    </div>
+                    <div class="input-group">
+                        <select id="category" required>
+                            <option value="" disabled selected>Select Category</option>
+                            <option value="Food">🍔 Food</option>
+                            <option value="Transport">🚗 Transport</option>
+                            <option value="Shopping">🛍️ Shopping</option>
+                            <option value="Other">✨ Other</option>
+                        </select>
+                        <input type="text" id="note" placeholder="What was it for?">
+                    </div>
+                    <button type="submit" class="btn-primary">Add Transaction</button>
+                </form>
+            </section>
+
+            <section class="list-section card">
+                <div class="list-header">
+                    <h3>Recent Transactions</h3>
+                    <select id="filterCategory">
+                        <option value="All">All Categories</option>
+                        <option value="Food">Food</option>
+                        <option value="Transport">Transport</option>
+                        <option value="Shopping">Shopping</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <ul id="expenseList"></ul>
+            </section>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

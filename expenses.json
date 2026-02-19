@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1766731572647,
+    "date": "2025-10-20",
+    "amount": 200,
+    "category": "Food",
+    "note": "lunch"
+  },
+  {
+    "id": 1766731809995,
+    "date": "2025-02-20",
+    "amount": 1000,
+    "category": "Shopping",
+    "note": "dress"
+  },
+  {
+    "id": 1766732344807,
+    "date": "2025-10-30",
+    "amount": 700,
+    "category": "Food",
+    "note": "dinner"
+  },
+  {
+    "id": 1766732607905,
+    "date": "2020-12-20",
+    "amount": 50,
+    "category": "Transport",
+    "note": "school"
+  },
+  {
+    "id": 1766732643414,
+    "date": "2025-12-01",
+    "amount": 20,
+    "category": "Food",
+    "note": "tea"
+  },
+  {
+    "id": 1766732689053,
+    "date": "2025-12-26",
+    "amount": 30,
+    "category": "Other",
+    "note": "medicine"
+  },
+  {
+    "id": 1766733155903,
+    "date": "2025-12-02",
+    "amount": 100,
+    "category": "Transport",
+    "note": "temple"
+  },
+  {
+    "id": 1766742529185,
+    "date": "2025-03-09",
+    "amount": 1000,
+    "category": "Other",
+    "note": "specs"
+  }
+]

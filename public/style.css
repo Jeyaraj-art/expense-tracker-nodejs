@@ -1,0 +1,197 @@
+:root {
+    --primary: #6366f1;
+    --bg: #161f36;          /* Dark background */
+    --card: #111827;        /* Card background */
+    --text: #e5e7eb;        /* Light text */
+    --success: #22c55e;
+}
+
+/* =====================
+   GLOBAL
+===================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* =====================
+   HEADER
+===================== */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 span {
+    color: var(--primary);
+}
+
+/* =====================
+   GRID
+===================== */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* =====================
+   CARD (HOVER BOARD)
+===================== */
+.card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    animation: fadeUp 0.6s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(99, 102, 241, 0.25);
+}
+
+/* =====================
+   SUMMARY CARDS
+===================== */
+.summary-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    grid-column: span 2;
+}
+
+.total-card h3 {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin: 0;
+}
+
+.total-card p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 5px 0 0 0;
+}
+
+.highlight {
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: white;
+}
+
+.highlight h3 {
+    color: #e0e7ff;
+}
+
+/* =====================
+   FORM
+===================== */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input,
+select {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background: #020617;
+    color: var(--text);
+    outline: none;
+}
+
+input::placeholder {
+    color: #94a3b8;
+}
+
+/* =====================
+   BUTTON
+===================== */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
+}
+
+/* =====================
+   LIST
+===================== */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border-bottom: 1px solid #1e293b;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+li:hover {
+    background: rgba(99, 102, 241, 0.08);
+    transform: translateX(4px);
+}
+
+/* =====================
+   ANIMATIONS
+===================== */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-section {
+        grid-template-columns: 1fr;
+        grid-column: span 1;
+    }
+}
+/* Make date picker icon visible in dark mode */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);        /* Makes icon white */
+    cursor: pointer;
+    opacity: 1;
+    transform: scale(1.2);    /* Slightly bigger (bold look) */
+}
+
